@@ -1,0 +1,24 @@
+# Core data analysis
+pandas>=2.0
+numpy>=1.24
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Jupyter environment
+jupyter>=1.0
+notebook>=7.0
+
+# FastAPI and server
+fastapi>=0.110
+uvicorn>=0.27
+
+# Validation and schemas
+pydantic>=2.0
+
+# Date handling
+python-dateutil>=2.8
+
+# Logging and utilities
+python-dotenv>=1.0
